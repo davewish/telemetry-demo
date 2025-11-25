@@ -4,6 +4,9 @@ target/
 !**/src/test/**/target/
 
 ### IntelliJ IDEA ###
+# IntelliJ IDEA
+.idea/
+*.iml
 .idea/modules.xml
 .idea/jarRepositories.xml
 .idea/compiler.xml
@@ -36,6 +39,3 @@ build/
 
 ### Mac OS ###
 .DS_Store
-# IntelliJ IDEA
-.idea/
-*.iml

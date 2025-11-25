@@ -9,7 +9,7 @@ This is a **multi-module Spring Boot project** that demonstrates a telemetry pro
     - Uses a custom `TelemetrySerializer` to serialize Java objects with `Instant` timestamps.
     - Includes unit and integration tests with Testcontainers.
 
-2. **Integration Service** (`integration-service`):
+2. **Ingestion Service** (`ingestion-service`):
     - Consumes telemetry events from `telemetry.raw`.
     - Processes/transforms the data.
     - Produces processed events to `telemetry.processed`.
